@@ -16,7 +16,7 @@
   --fs-title: 1.9rem;   /* page titles (About me, Research, Teaching) */
   --fs-h2: 1.35rem;     /* section headings (Publications, Courses, Contact) */
   --fs-h3: 1.05rem;     /* sub-headings and your name in the top bar */
-  --fs-body: 0.85rem;      /* all running text, lists, paper titles */
+  --fs-body: 0.9rem;      /* all running text, lists, paper titles */
   --fs-nav: 0.95rem;    /* top menu (Home, Research, Teaching) */
   --fs-small: 0.9rem;   /* left panel, co-authors, buttons */
   --fs-abstract: 0.9rem; /* text inside the opened abstracts */
