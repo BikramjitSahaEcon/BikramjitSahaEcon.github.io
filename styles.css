@@ -16,7 +16,7 @@
   --fs-title: 1.9rem;   /* page titles (About me, Research, Teaching) */
   --fs-h2: 1.35rem;     /* section headings (Publications, Courses, Contact) */
   --fs-h3: 1.05rem;     /* sub-headings and your name in the top bar */
-  --fs-body: 0.95rem;      /* all running text, lists, paper titles */
+  --fs-body: 1rem;      /* all running text, lists, paper titles */
   --fs-nav: 0.95rem;    /* top menu (Home, Research, Teaching) */
   --fs-small: 0.9rem;   /* left panel, co-authors, buttons */
   --fs-abstract: 0.9rem; /* text inside the opened abstracts */
@@ -28,8 +28,8 @@
 
 * { box-sizing: border-box; }
 
-html { font-size: 15px; }
-@media (min-width: 1024px) { html { font-size: 16px; } }
+html { font-size: 16px; }
+@media (min-width: 1024px) { html { font-size: 17px; } }
 
 body {
   margin: 0;
@@ -439,3 +439,11 @@ a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 .author-links .fa-researchgate { color: #00CCBB; }
 .author-links .fa-orcid { color: #A6CE39; }
 .author-links .fa-github { color: #181717; }
+
+/* Phones: the profile block (photo, name, title, location, email) shows
+   only on the Home page; Research and Teaching open straight on their content */
+@media (max-width: 899px) {
+  .subpage .author-top,
+  .subpage .author-links:not(.author-social) { display: none !important; }
+  .subpage .page { padding-top: 8px; }
+}
