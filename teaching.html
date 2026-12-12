@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teaching - Bikramjit Saha</title>
+<meta name="description" content="Bikramjit Saha, Assistant Professor of Economics at Lebanon Valley College. Research in macroeconomics, international trade, labor economics and immigration.">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="site-title" href="./">Bikramjit Saha</a>
+    <a class="header-cv" href="https://drive.google.com/file/d/1btCMjSmLTKb0GfnwJY8BB8X2UlgZ-Zz-/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+    <nav aria-label="Main" id="main-nav">
+      <ul class="nav">
+        <li><a href="./">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="teaching.html" aria-current="page">Teaching</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="wrapper">
+  <aside class="author" id="sidebar"></aside>
+  <script>
+    // Loads the shared left panel from sidebar.html
+    fetch('sidebar.html')
+      .then(function (r) { if (!r.ok) throw new Error(); return r.text(); })
+      .then(function (html) { document.getElementById('sidebar').innerHTML = html; })
+      .catch(function () {
+        document.getElementById('sidebar').innerHTML = '<h3 class="author-name">Bikramjit Saha</h3>';
+      });
+  </script>
+
+  <main class="page">
+    <h1 class="page-title visually-hidden">Teaching</h1>
+
+    <!-- <h2>Courses Taught</h2> -->
+    <!-- COURSES BY INSTITUTION (newest first).
+         Each course is one <li> block: the course code and name, then a sub-point
+         listing the semesters taught, separated by commas.
+         Replace anything in [square brackets]. Copy a course's whole <li>...</li> block to add a course,
+         or copy a whole <div class="institution"> block to add an institution. -->
+    <div class="institution">
+      <h3><a href="https://www.lvc.edu/" target="_blank" rel="noopener">Lebanon Valley College</a></h3>
+      <ul class="courses">
+        <li><span class="course">MBA 805: Financial Policy</span>
+          <ul class="terms"><li>Fall 2024, Spring 2025, Fall 2025, Spring 2026, Fall 2026</li></ul>
+        </li>
+        <li><span class="course">ECN 332: International Trade</span>
+          <ul class="terms"><li>Fall 2024, Fall 2026</li></ul>
+        </li>
+        <li><span class="course">ECN 331: International Finance</span>
+          <ul class="terms"><li>Fall 2025</li></ul>
+        </li>
+        <li><span class="course">ECN 230: Cost-Benefit Analysis</span>
+          <ul class="terms"><li>Spring 2025</li></ul>
+        </li>
+        <li><span class="course">ECN 202: Intermediate Macroeconomics</span>
+          <ul class="terms"><li>Spring 2027</li></ul>
+        </li>
+        <li><span class="course">ECN 102: Principles of Macroeconomics</span>
+          <ul class="terms"><li>Fall 2024, Spring 2025, Fall 2025, Spring 2026, Fall 2026</li></ul>
+        </li>
+      </ul>
+    </div>
+    <div class="institution">
+      <h3><a href="https://www.holycross.edu/" target="_blank" rel="noopener">College of the Holy Cross</a></h3>
+      <ul class="courses">
+        <li><span class="course">ECON 307: International Trade</span>
+          <ul class="terms"><li>Spring 2024</li></ul>
+        </li>
+        <li><span class="course">ECON 249: Statistics</span>
+          <ul class="terms"><li>Fall 2023</li></ul>
+        </li>
+        <li><span class="course">ECON 110: Principles of Economics</span>
+          <ul class="terms"><li>Fall 2023, Spring 2024</li></ul>
+        </li>
+      </ul>
+    </div>
+    <div class="institution">
+      <h3><a href="https://www.rockhurst.edu/" target="_blank" rel="noopener">Rockhurst University</a></h3>
+      <ul class="courses">
+        <li><span class="course">EC 1100: Principles of Microeconomics</span>
+          <ul class="terms"><li>Spring 2023</li></ul>
+        </li>
+        <li><span class="course">EC 1000: Principles of Macroeconomics</span>
+          <ul class="terms"><li>Fall 2022</li></ul>
+        </li>
+        <li><span class="course">POL 1000: Public Policy</span>
+          <ul class="terms"><li>Fall 2022</li></ul>
+        </li>
+      </ul>
+    </div>
+    <div class="institution">
+      <h3><a href="https://www.unh.edu/" target="_blank" rel="noopener">University of New Hampshire</a></h3>
+      <ul class="courses">
+        <li><span class="course">ECON 402: Principles of Microeconomics</span>
+          <ul class="terms"><li>Fall 2020, Spring 2021, Fall 2021, Spring 2022</li></ul>
+        </li>
+      </ul>
+    </div>
+
+    <!-- PREVIOUS LIST (by course level), kept for reference. Not shown on the site.
+    <h3>Graduate</h3>
+    <ul>
+      <li>Financial Policy (MBA)</li>
+    </ul>
+
+    <h3>Undergraduate electives (200-400 level)</h3>
+    <ul>
+      <li>International Trade</li>
+      <li>International Finance</li>
+      <li>Cost-Benefit Analysis</li>
+    </ul>
+
+    <h3>Undergraduate foundations (100-200 level)</h3>
+    <ul>
+      <li>Principles of Macroeconomics</li>
+      <li>Principles of Microeconomics</li>
+      <li>Principles of Economics</li>
+      <li>Statistics</li>
+      <li>Introduction to Public Policy</li>
+    </ul>
+    -->
+
+    <h2>Cognate in College Teaching</h2>
+    <p class="highlight">I have obtained the <strong>Cognate in College Teaching</strong> from the University of New Hampshire.</p>
+    <p>The Cognate is offered by the UNH Graduate School in conjunction with the Center for Excellence and Innovation in Teaching and Learning and is designed to enhance the effectiveness of college teaching. The curriculum offers a rich blend of teaching and learning theory, a comprehensive overview of the current best teaching practices in higher education, and practical strategies for applying what is learned.</p>
+    <h3>Courses completed towards the Cognate</h3>
+    <ul>
+      <li>Issues in College Teaching</li>
+      <li>Teaching with Writing</li>
+      <li>Cognition, Teaching, and Learning</li>
+      <li>Classroom Research and Assessment Methods</li>
+      <li>Teaching Economics</li>
+    </ul>
+  </main>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p class="follow follow-desktop"><strong>Follow:</strong><a href="mailto:saha@lvc.edu"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a><a href="https://x.com/bikramsahaecon" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i> Twitter / X</a><a href="https://www.researchgate.net/profile/Bikramjit-Saha-2" target="_blank" rel="noopener"><i class="fa-brands fa-researchgate" aria-hidden="true"></i> ResearchGate</a></p>
+    <p class="follow follow-phone"><strong>Follow:</strong><a href="https://www.linkedin.com/in/bikramjit-saha-01115788/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a><a href="https://x.com/bikramsahaecon" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i> Twitter / X</a><a href="https://scholar.google.com/citations?user=iytxe_EAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i> Google Scholar</a><a href="https://www.researchgate.net/profile/Bikramjit-Saha-2" target="_blank" rel="noopener"><i class="fa-brands fa-researchgate" aria-hidden="true"></i> ResearchGate</a></p>
+    <p>&copy; 2026 Bikramjit Saha. Hosted on GitHub Pages.</p>
+  </div>
+</footer>
+
+<script>
+  // Phone menu: open and close the dropdown with the menu button
+  (function () {
+    var btn = document.querySelector('.menu-toggle');
+    var head = document.querySelector('.masthead');
+    if (!btn || !head) return;
+    function set(open) {
+      head.classList.toggle('menu-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(!head.classList.contains('menu-open')); });
+    document.addEventListener('click', function (e) { if (!head.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  })();
+</script>
+</body>
+</html>

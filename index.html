@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bikramjit Saha</title>
+<meta name="description" content="Bikramjit Saha, Assistant Professor of Economics at Lebanon Valley College. Research in macroeconomics, international trade, labor economics and immigration.">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <a class="site-title" href="./">Bikramjit Saha</a>
+    <a class="header-cv" href="https://drive.google.com/file/d/1btCMjSmLTKb0GfnwJY8BB8X2UlgZ-Zz-/view?usp=sharing" target="_blank" rel="noopener">CV</a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+      <span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span>
+    </button>
+    <nav aria-label="Main" id="main-nav">
+      <ul class="nav">
+        <li><a href="./" aria-current="page">Home</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="teaching.html">Teaching</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="wrapper">
+  <aside class="author" id="sidebar"></aside>
+  <script>
+    // Loads the shared left panel from sidebar.html
+    fetch('sidebar.html')
+      .then(function (r) { if (!r.ok) throw new Error(); return r.text(); })
+      .then(function (html) { document.getElementById('sidebar').innerHTML = html; })
+      .catch(function () {
+        document.getElementById('sidebar').innerHTML = '<h3 class="author-name">Bikramjit Saha</h3>';
+      });
+  </script>
+
+  <main class="page">
+    <h1 class="page-title visually-hidden">About me</h1>
+    <p>Welcome to my personal website!</p>
+    <p>I am an Assistant Professor in the Department of Business, Accounting, and Economics at <a href="https://www.lvc.edu/" target="_blank" rel="noopener">Lebanon Valley College</a>. I work at the intersection of macroeconomics, international trade, and labor economics.</p>
+    <p>My research examines how international trade and immigration shape workers&rsquo; lives and opportunities. I study how labor markets adjust as economies become more connected, and how these adjustments differ across workers and communities. My broader aim is to understand who gains and who loses from these changes, and what this means for inequality and welfare.</p>
+    <p>I received my Ph.D. in Economics from the <a href="https://www.unh.edu/" target="_blank" rel="noopener">University of New Hampshire</a> in 2023. Prior to graduating, I served as an adjunct faculty member in economics in the <a href="https://www.rockhurst.edu/helzberg" target="_blank" rel="noopener">Helzberg School of Management</a> at <a href="https://www.rockhurst.edu/" target="_blank" rel="noopener">Rockhurst University</a>. Before joining Lebanon Valley College, I was a Visiting Assistant Professor at the <a href="https://www.holycross.edu/" target="_blank" rel="noopener">College of the Holy Cross</a>.</p>
+    <!-- PREVIOUS BIO (first paragraph), kept for reference. Not shown on the site.
+    <p>I am an Assistant Professor in the Department of Business, Accounting, and Economics at <a href="https://www.lvc.edu/">Lebanon Valley College</a>. I research topics in Macroeconomics and Labor Economics, with a particular emphasis on immigrant labor markets and their interactions with international trade. In addition, I am interested in investigating the significance of environmental factors in understanding labor market inequality.</p>
+    -->
+    <!-- <p><strong>Research Interests:</strong> Macroeconomics, International Trade, Labor Economics, Immigration</p> -->
+    <p><a class="btn" href="https://drive.google.com/file/d/1btCMjSmLTKb0GfnwJY8BB8X2UlgZ-Zz-/view?usp=sharing" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i>&nbsp; View CV</a></p>
+
+    <h2>Contact</h2>
+    <p><strong>Email:</strong> <a href="mailto:saha@lvc.edu">saha@lvc.edu</a><br>
+       <strong>Office:</strong> Lynch Memorial Hall 121</p>
+    <!-- <p>For more details on my teaching experience, kindly visit <a href="teaching.html">Teaching</a>.</p> -->
+  </main>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p class="follow follow-desktop"><strong>Follow:</strong><a href="mailto:saha@lvc.edu"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a><a href="https://x.com/bikramsahaecon" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i> Twitter / X</a><a href="https://www.researchgate.net/profile/Bikramjit-Saha-2" target="_blank" rel="noopener"><i class="fa-brands fa-researchgate" aria-hidden="true"></i> ResearchGate</a></p>
+    <p class="follow follow-phone"><strong>Follow:</strong><a href="https://www.linkedin.com/in/bikramjit-saha-01115788/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a><a href="https://x.com/bikramsahaecon" target="_blank" rel="noopener"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i> Twitter / X</a><a href="https://scholar.google.com/citations?user=iytxe_EAAAAJ&amp;hl=en" target="_blank" rel="noopener"><i class="fa-brands fa-google-scholar" aria-hidden="true"></i> Google Scholar</a><a href="https://www.researchgate.net/profile/Bikramjit-Saha-2" target="_blank" rel="noopener"><i class="fa-brands fa-researchgate" aria-hidden="true"></i> ResearchGate</a></p>
+    <p>&copy; 2026 Bikramjit Saha. Hosted on GitHub Pages.</p>
+  </div>
+</footer>
+
+<script>
+  // Phone menu: open and close the dropdown with the menu button
+  (function () {
+    var btn = document.querySelector('.menu-toggle');
+    var head = document.querySelector('.masthead');
+    if (!btn || !head) return;
+    function set(open) {
+      head.classList.toggle('menu-open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); set(!head.classList.contains('menu-open')); });
+    document.addEventListener('click', function (e) { if (!head.contains(e.target)) set(false); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') set(false); });
+  })();
+</script>
+</body>
+</html>
